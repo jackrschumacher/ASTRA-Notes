@@ -8,11 +8,11 @@ weight: 1
 
 To setup citadel embedded code, you need a few tools, listed below. 
 
-{{< cards cols = "1">}}
+{{< cards cols = "2">}}
 
 
 {{< card link="https://code.visualstudio.com/Download" title="Visual Studio Code" icon="code" >}}
-{{< card link="https://git-scm.com/install/" title="Git" icon="code" >}}
+{{< card link="https://git-scm.com/install/" title="Git" icon="simple:git" >}}
 
 {{< /cards >}}
 
@@ -20,23 +20,23 @@ To setup citadel embedded code, you need a few tools, listed below.
 Once you have installed Visual Studio Code, you need the following extensions:
 
 
-{{< cards cols = "1">}}
+{{< cards cols = "2">}}
 
 
-{{< card link="https://marketplace.visualstudio.com/items?itemName=platformio.platformio-ide" title="PlaformIO extension for Visual Studio Code" icon="code" >}}
-{{< card link="https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools" title="Microsoft C/C++ for Visual Studio Code" icon="code" >}}
+{{< card link="https://marketplace.visualstudio.com/items?itemName=platformio.platformio-ide" title="PlaformIO extension for Visual Studio Code" icon="simple:platformio" >}}
+{{< card link="https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools" title="Microsoft C/C++ for Visual Studio Code" icon="simple:cplusplus" >}}
 
 {{< /cards >}}
 
 
 
-> [!CAUTION]
+> [!CAUTION]- Using the ESP-32-Devkit V1
 >
 > If you are using the `ESP-32-Devkit V1` you need to download the following driver:
 >{{< cards cols = "1">}}
 
 
-{{< card link="https://marketplace.visualstudio.com/items?itemName=platformio.platformio-ide" title="Silicon Labs USB to UART driver" icon="code" >}}
+{{< card link="https://marketplace.visualstudio.com/items?itemName=platformio.platformio-ide" title="Silicon Labs USB to UART driver" icon="tabler:usb" >}}
 
 
 {{< /cards >}}
@@ -48,9 +48,6 @@ Once you have installed Visual Studio Code, you need the following extensions:
 
 ### Setting up the repository and PlatformIO project
 
-> [!IMPORTANT]
->
-> The current published repository branch `(citadel-2026)` uses the `ESP32-DevKitV1` not the `ESP32-S3-DevKit`
 
 First clone the git repository using the following link:
 
@@ -65,7 +62,7 @@ You want to be on the `citadel-2026` branch
 {{< cards cols = "1">}}
 
 
-{{< card link="https://github.com/SHC-ASTRA/biosensor-embedded/tree/citadel-2026" title="Biosensor-embedded GitHub repository" icon="code" >}}
+{{< card link="https://github.com/SHC-ASTRA/biosensor-embedded/tree/citadel-2026" title="Biosensor-embedded GitHub repository" icon="simple:github" >}}
 
 
 {{< /cards >}}
